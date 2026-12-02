@@ -20,6 +20,8 @@ Contributions most welcome.
 
 [A Diverse List Of Robotics Learning Papers: From AI Experts To You](http://bohg.cs.stanford.edu/list/index.php)
 
+[BotsTest](https://botstest.com/) — [Imitation learning roadmap](https://botstest.com/roadmaps/research/imitation-learning-data-policy/) covering demonstration quality, bounded training tasks, and held-out evaluation.
+
 ## Videos
 [Stanford Seminar - The Next Generation of Robot Learning](https://www.youtube.com/watch?v=tcFLwgqO7G0)
 [RI Seminar: Chelsea Finn : Data Scalability for Robot Learning](https://www.youtube.com/watch?v=LGlgSeWemcM)
